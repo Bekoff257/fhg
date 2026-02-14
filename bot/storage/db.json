@@ -1,0 +1,10 @@
+{
+  "settings": {
+    "prankMode": false,
+    "autoReplyChance": 0.1,
+    "silencedUntil": 0
+  },
+  "optOutUsers": [],
+  "leaderboard": {},
+  "lastTargetHits": {}
+}
